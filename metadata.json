@@ -1,0 +1,6 @@
+{
+  "name": "Société EGALUM",
+  "description": "Société EGALUM - Spécialiste en Menuiserie Aluminium, Façades Vitrées, Inox & Vente d'accessoires au Maroc (+10 ans d'expérience). Agences : Imintanout • Chichaoua • Marrakech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
